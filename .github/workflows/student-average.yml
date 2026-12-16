@@ -1,0 +1,12 @@
+name: Student marks average
+
+on: push
+
+jobs:
+  calculate-average:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Calculate and report average
+        run: python3 calculate_average.py
